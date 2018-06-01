@@ -6,7 +6,7 @@ Linux shell script work summary
 
 ----
 
-centos maria db install on virtual box
+마리아 디비 설치(virtual box, centos 6.x)
 ====
 
 ----
