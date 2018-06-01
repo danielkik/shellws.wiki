@@ -1,9 +1,3 @@
-마리아 디비 설치(virtual box, centos 6.x)
-====
-
-----
-
-
 ### 방화벽 끄기
 ```
 service iptables stop
